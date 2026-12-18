@@ -118,3 +118,5 @@ export async function GET() {
 | 2026-06-17 | Progression test passed: 4/5 tests pass, 1 skipped (position history) |
 | 2026-06-17 | Fixed typo in PrehistoricProgress interface: totalCandesProcessed → totalCandlesProcessed |
 | Initial | Template created with base setup |
+
+- 2026-12-18 · Offline multi-timeframe research suite and cost checks in shared/cts-trend-breakout/ADAPTIVE.md. Trading defaults unchanged.
